@@ -1,0 +1,25 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isOwner(userId) { return signedIn() && request.auth.uid == userId; }
+    function isAdmin() { return signedIn() && exists(/databases/$(database)/documents/admin/$(request.auth.uid)); }
+
+    match /products/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /categories/{id} { allow read: if true; allow write: if isAdmin(); }
+    match /banners/{id} { allow read: if resource.data.isActive == true || isAdmin(); allow write: if isAdmin(); }
+    match /users/{uid} { allow read, update, delete: if isOwner(uid) || isAdmin(); allow create: if isOwner(uid); }
+    match /cart/{uid} { allow read, write: if isOwner(uid) || isAdmin(); }
+    match /wishlist/{uid} { allow read, write: if isOwner(uid) || isAdmin(); }
+    match /settings/{uid} { allow read, write: if isOwner(uid) || isAdmin(); }
+    match /orders/{id} { allow read: if isOwner(resource.data.userId) || isAdmin(); allow create: if isOwner(request.resource.data.userId); allow update, delete: if isAdmin(); }
+    match /reviews/{id} { allow read: if resource.data.status == 'approved' || isAdmin(); allow create: if isOwner(request.resource.data.userId); allow update, delete: if isAdmin(); }
+    match /notifications/{id} { allow read, update: if isOwner(resource.data.userId) || isAdmin(); allow create, delete: if isAdmin(); }
+    match /tracking/{id} { allow read: if isAdmin() || isOwner(resource.data.userId); allow write: if isAdmin(); }
+    match /analytics/{id} { allow read, write: if isAdmin(); }
+    match /coupons/{id} { allow read: if signedIn(); allow write: if isAdmin(); }
+    match /support/{id} { allow read, create, update: if isOwner(resource.data.userId) || isOwner(request.resource.data.userId) || isAdmin(); }
+    match /activity_logs/{id} { allow read: if isAdmin(); allow create: if signedIn(); }
+    match /admin/{uid} { allow read: if isOwner(uid) || isAdmin(); allow write: if isAdmin(); }
+  }
+}

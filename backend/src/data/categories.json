@@ -1,0 +1,62 @@
+[
+  {
+    "id": "leather-jackets",
+    "name": "Leather Jackets",
+    "imageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+    "productCount": 12
+  },
+  {
+    "id": "leather-bags",
+    "name": "Leather Bags",
+    "imageUrl": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+    "productCount": 12
+  },
+  {
+    "id": "wallets",
+    "name": "Wallets",
+    "imageUrl": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+    "productCount": 12
+  },
+  {
+    "id": "belts",
+    "name": "Belts",
+    "imageUrl": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+    "productCount": 12
+  },
+  {
+    "id": "shoes",
+    "name": "Shoes",
+    "imageUrl": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+    "productCount": 12
+  },
+  {
+    "id": "watches",
+    "name": "Watches",
+    "imageUrl": "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+    "productCount": 12
+  },
+  {
+    "id": "travel-bags",
+    "name": "Travel Bags",
+    "imageUrl": "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+    "productCount": 12
+  },
+  {
+    "id": "office-bags",
+    "name": "Office Bags",
+    "imageUrl": "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+    "productCount": 12
+  },
+  {
+    "id": "accessories",
+    "name": "Accessories",
+    "imageUrl": "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+    "productCount": 12
+  },
+  {
+    "id": "premium-collections",
+    "name": "Premium Collections",
+    "imageUrl": "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+    "productCount": 12
+  }
+]

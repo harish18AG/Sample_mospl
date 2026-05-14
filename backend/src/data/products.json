@@ -1,0 +1,4742 @@
+[
+  {
+    "id": "leather-jackets-1",
+    "category": "Leather Jackets",
+    "name": "Heritage Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2999,
+    "offerPrice": 2699,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 18,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-jackets-2",
+    "category": "Leather Jackets",
+    "name": "Aurelia Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 4174,
+    "offerPrice": 3549,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 25,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-jackets-3",
+    "category": "Leather Jackets",
+    "name": "Madras Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 5349,
+    "offerPrice": 4279,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 32,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-jackets-4",
+    "category": "Leather Jackets",
+    "name": "Regal Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 5999,
+    "offerPrice": 4499,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 39,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-jackets-5",
+    "category": "Leather Jackets",
+    "name": "Signature Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 7174,
+    "offerPrice": 5019,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 46,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-jackets-6",
+    "category": "Leather Jackets",
+    "name": "Artisan Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 8349,
+    "offerPrice": 5429,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 53,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-jackets-7",
+    "category": "Leather Jackets",
+    "name": "Cognac Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 8999,
+    "offerPrice": 8099,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 60,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-jackets-8",
+    "category": "Leather Jackets",
+    "name": "Noir Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 10174,
+    "offerPrice": 8649,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 67,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-jackets-9",
+    "category": "Leather Jackets",
+    "name": "Executive Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 11349,
+    "offerPrice": 9079,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 74,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-jackets-10",
+    "category": "Leather Jackets",
+    "name": "Voyager Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 11999,
+    "offerPrice": 8999,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 81,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-jackets-11",
+    "category": "Leather Jackets",
+    "name": "Classic Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 13174,
+    "offerPrice": 9219,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 24,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-jackets-12",
+    "category": "Leather Jackets",
+    "name": "Reserve Jackets",
+    "shortDescription": "Premium jacket crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather jackets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 14349,
+    "offerPrice": 9329,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 31,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-1",
+    "category": "Leather Bags",
+    "name": "Heritage Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1499,
+    "offerPrice": 1349,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 18,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-2",
+    "category": "Leather Bags",
+    "name": "Aurelia Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2382,
+    "offerPrice": 2019,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 25,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-3",
+    "category": "Leather Bags",
+    "name": "Madras Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3265,
+    "offerPrice": 2609,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 32,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-4",
+    "category": "Leather Bags",
+    "name": "Regal Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3624,
+    "offerPrice": 2719,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 39,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-5",
+    "category": "Leather Bags",
+    "name": "Signature Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 4507,
+    "offerPrice": 3149,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 46,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-6",
+    "category": "Leather Bags",
+    "name": "Artisan Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 5390,
+    "offerPrice": 3499,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 53,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-7",
+    "category": "Leather Bags",
+    "name": "Cognac Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 5749,
+    "offerPrice": 5169,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 60,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-8",
+    "category": "Leather Bags",
+    "name": "Noir Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 6632,
+    "offerPrice": 5639,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 67,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-9",
+    "category": "Leather Bags",
+    "name": "Executive Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 7515,
+    "offerPrice": 6009,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 74,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-10",
+    "category": "Leather Bags",
+    "name": "Voyager Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 7874,
+    "offerPrice": 5909,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 81,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-11",
+    "category": "Leather Bags",
+    "name": "Classic Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 8757,
+    "offerPrice": 6129,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 24,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "leather-bags-12",
+    "category": "Leather Bags",
+    "name": "Reserve Bags",
+    "shortDescription": "Premium bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined leather bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 9640,
+    "offerPrice": 6269,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 31,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-1",
+    "category": "Wallets",
+    "name": "Heritage Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 499,
+    "offerPrice": 449,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 18,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-2",
+    "category": "Wallets",
+    "name": "Aurelia Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 882,
+    "offerPrice": 749,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 25,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-3",
+    "category": "Wallets",
+    "name": "Madras Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1265,
+    "offerPrice": 1009,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 32,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-4",
+    "category": "Wallets",
+    "name": "Regal Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1124,
+    "offerPrice": 839,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 39,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-5",
+    "category": "Wallets",
+    "name": "Signature Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1507,
+    "offerPrice": 1049,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 46,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-6",
+    "category": "Wallets",
+    "name": "Artisan Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1890,
+    "offerPrice": 1229,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 53,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-7",
+    "category": "Wallets",
+    "name": "Cognac Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1749,
+    "offerPrice": 1569,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 60,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-8",
+    "category": "Wallets",
+    "name": "Noir Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2132,
+    "offerPrice": 1809,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 67,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-9",
+    "category": "Wallets",
+    "name": "Executive Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2515,
+    "offerPrice": 2009,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 74,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-10",
+    "category": "Wallets",
+    "name": "Voyager Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2374,
+    "offerPrice": 1779,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 81,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-11",
+    "category": "Wallets",
+    "name": "Classic Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2757,
+    "offerPrice": 1929,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 24,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "wallets-12",
+    "category": "Wallets",
+    "name": "Reserve Wallets",
+    "shortDescription": "Premium wallet crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined wallets piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3140,
+    "offerPrice": 2039,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 31,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-1",
+    "category": "Belts",
+    "name": "Heritage Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 699,
+    "offerPrice": 629,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 18,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-2",
+    "category": "Belts",
+    "name": "Aurelia Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1107,
+    "offerPrice": 939,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 25,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-3",
+    "category": "Belts",
+    "name": "Madras Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1515,
+    "offerPrice": 1209,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 32,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-4",
+    "category": "Belts",
+    "name": "Regal Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1399,
+    "offerPrice": 1049,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 39,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-5",
+    "category": "Belts",
+    "name": "Signature Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1807,
+    "offerPrice": 1259,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 46,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-6",
+    "category": "Belts",
+    "name": "Artisan Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2215,
+    "offerPrice": 1439,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 53,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-7",
+    "category": "Belts",
+    "name": "Cognac Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2099,
+    "offerPrice": 1889,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 60,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-8",
+    "category": "Belts",
+    "name": "Noir Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2507,
+    "offerPrice": 2129,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 67,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-9",
+    "category": "Belts",
+    "name": "Executive Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2915,
+    "offerPrice": 2329,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 74,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-10",
+    "category": "Belts",
+    "name": "Voyager Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2799,
+    "offerPrice": 2099,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 81,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-11",
+    "category": "Belts",
+    "name": "Classic Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3207,
+    "offerPrice": 2239,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 24,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "belts-12",
+    "category": "Belts",
+    "name": "Reserve Belts",
+    "shortDescription": "Premium belt crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined belts piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3615,
+    "offerPrice": 2349,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 31,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-1",
+    "category": "Shoes",
+    "name": "Heritage Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1999,
+    "offerPrice": 1799,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 18,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-2",
+    "category": "Shoes",
+    "name": "Aurelia Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2757,
+    "offerPrice": 2339,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 25,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-3",
+    "category": "Shoes",
+    "name": "Madras Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3515,
+    "offerPrice": 2809,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 32,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-4",
+    "category": "Shoes",
+    "name": "Regal Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3749,
+    "offerPrice": 2809,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 39,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-5",
+    "category": "Shoes",
+    "name": "Signature Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 4507,
+    "offerPrice": 3149,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 46,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-6",
+    "category": "Shoes",
+    "name": "Artisan Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 5265,
+    "offerPrice": 3419,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 53,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-7",
+    "category": "Shoes",
+    "name": "Cognac Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 5499,
+    "offerPrice": 4949,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 60,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-8",
+    "category": "Shoes",
+    "name": "Noir Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 6257,
+    "offerPrice": 5319,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 67,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-9",
+    "category": "Shoes",
+    "name": "Executive Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 7015,
+    "offerPrice": 5609,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 74,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-10",
+    "category": "Shoes",
+    "name": "Voyager Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 7249,
+    "offerPrice": 5439,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 81,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-11",
+    "category": "Shoes",
+    "name": "Classic Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 8007,
+    "offerPrice": 5599,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 24,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "shoes-12",
+    "category": "Shoes",
+    "name": "Reserve Shoes",
+    "shortDescription": "Premium shoes crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined shoes piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 8765,
+    "offerPrice": 5699,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 31,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-1",
+    "category": "Watches",
+    "name": "Heritage Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1999,
+    "offerPrice": 1799,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 18,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-2",
+    "category": "Watches",
+    "name": "Aurelia Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3090,
+    "offerPrice": 2629,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 25,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-3",
+    "category": "Watches",
+    "name": "Madras Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 4182,
+    "offerPrice": 3349,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 32,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-4",
+    "category": "Watches",
+    "name": "Regal Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 4749,
+    "offerPrice": 3559,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 39,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-5",
+    "category": "Watches",
+    "name": "Signature Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 5840,
+    "offerPrice": 4089,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 46,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-6",
+    "category": "Watches",
+    "name": "Artisan Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 6932,
+    "offerPrice": 4509,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 53,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-7",
+    "category": "Watches",
+    "name": "Cognac Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 7499,
+    "offerPrice": 6749,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 60,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-8",
+    "category": "Watches",
+    "name": "Noir Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 8590,
+    "offerPrice": 7299,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 67,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-9",
+    "category": "Watches",
+    "name": "Executive Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 9682,
+    "offerPrice": 7749,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 74,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-10",
+    "category": "Watches",
+    "name": "Voyager Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 10249,
+    "offerPrice": 7689,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 81,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-11",
+    "category": "Watches",
+    "name": "Classic Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 11340,
+    "offerPrice": 7939,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 24,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "watches-12",
+    "category": "Watches",
+    "name": "Reserve Watches",
+    "shortDescription": "Premium watch crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined watches piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 12432,
+    "offerPrice": 8079,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 31,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-1",
+    "category": "Travel Bags",
+    "name": "Heritage Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2499,
+    "offerPrice": 2249,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 18,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-2",
+    "category": "Travel Bags",
+    "name": "Aurelia Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3299,
+    "offerPrice": 2799,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 25,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-3",
+    "category": "Travel Bags",
+    "name": "Madras Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 4099,
+    "offerPrice": 3279,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 32,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-4",
+    "category": "Travel Bags",
+    "name": "Regal Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 4374,
+    "offerPrice": 3279,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 39,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-5",
+    "category": "Travel Bags",
+    "name": "Signature Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 5174,
+    "offerPrice": 3619,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 46,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-6",
+    "category": "Travel Bags",
+    "name": "Artisan Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 5974,
+    "offerPrice": 3879,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 53,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-7",
+    "category": "Travel Bags",
+    "name": "Cognac Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 6249,
+    "offerPrice": 5619,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 60,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-8",
+    "category": "Travel Bags",
+    "name": "Noir Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 7049,
+    "offerPrice": 5989,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 67,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-9",
+    "category": "Travel Bags",
+    "name": "Executive Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 7849,
+    "offerPrice": 6279,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 74,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-10",
+    "category": "Travel Bags",
+    "name": "Voyager Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 8124,
+    "offerPrice": 6089,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 81,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-11",
+    "category": "Travel Bags",
+    "name": "Classic Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 8924,
+    "offerPrice": 6249,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 24,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "travel-bags-12",
+    "category": "Travel Bags",
+    "name": "Reserve Travel Bags",
+    "shortDescription": "Premium travel-bag crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined travel bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 9724,
+    "offerPrice": 6319,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 31,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-1",
+    "category": "Office Bags",
+    "name": "Heritage Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1999,
+    "offerPrice": 1799,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 18,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-2",
+    "category": "Office Bags",
+    "name": "Aurelia Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2757,
+    "offerPrice": 2339,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 25,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-3",
+    "category": "Office Bags",
+    "name": "Madras Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3515,
+    "offerPrice": 2809,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 32,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-4",
+    "category": "Office Bags",
+    "name": "Regal Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3749,
+    "offerPrice": 2809,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 39,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-5",
+    "category": "Office Bags",
+    "name": "Signature Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 4507,
+    "offerPrice": 3149,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 46,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-6",
+    "category": "Office Bags",
+    "name": "Artisan Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 5265,
+    "offerPrice": 3419,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 53,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-7",
+    "category": "Office Bags",
+    "name": "Cognac Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 5499,
+    "offerPrice": 4949,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 60,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-8",
+    "category": "Office Bags",
+    "name": "Noir Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 6257,
+    "offerPrice": 5319,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 67,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-9",
+    "category": "Office Bags",
+    "name": "Executive Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 7015,
+    "offerPrice": 5609,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 74,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-10",
+    "category": "Office Bags",
+    "name": "Voyager Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 7249,
+    "offerPrice": 5439,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 81,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-11",
+    "category": "Office Bags",
+    "name": "Classic Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 8007,
+    "offerPrice": 5599,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 24,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "office-bags-12",
+    "category": "Office Bags",
+    "name": "Reserve Office Bags",
+    "shortDescription": "Premium briefcase crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined office bags piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 8765,
+    "offerPrice": 5699,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 31,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-1",
+    "category": "Accessories",
+    "name": "Heritage Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 499,
+    "offerPrice": 449,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 18,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-2",
+    "category": "Accessories",
+    "name": "Aurelia Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 965,
+    "offerPrice": 819,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 25,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-3",
+    "category": "Accessories",
+    "name": "Madras Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1432,
+    "offerPrice": 1149,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 32,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-4",
+    "category": "Accessories",
+    "name": "Regal Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1374,
+    "offerPrice": 1029,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 39,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-5",
+    "category": "Accessories",
+    "name": "Signature Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 1840,
+    "offerPrice": 1289,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 46,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-6",
+    "category": "Accessories",
+    "name": "Artisan Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2307,
+    "offerPrice": 1499,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 53,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-7",
+    "category": "Accessories",
+    "name": "Cognac Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2249,
+    "offerPrice": 2019,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 60,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-8",
+    "category": "Accessories",
+    "name": "Noir Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 2715,
+    "offerPrice": 2309,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 67,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-9",
+    "category": "Accessories",
+    "name": "Executive Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3182,
+    "offerPrice": 2549,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 74,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-10",
+    "category": "Accessories",
+    "name": "Voyager Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3124,
+    "offerPrice": 2339,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 81,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-11",
+    "category": "Accessories",
+    "name": "Classic Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 3590,
+    "offerPrice": 2509,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 24,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "accessories-12",
+    "category": "Accessories",
+    "name": "Reserve Accessories",
+    "shortDescription": "Premium leather-accessory crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined accessories piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 4057,
+    "offerPrice": 2639,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 31,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "Free Size"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-1",
+    "category": "Premium Collections",
+    "name": "Heritage Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 4999,
+    "offerPrice": 4499,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 18,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-2",
+    "category": "Premium Collections",
+    "name": "Aurelia Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 6840,
+    "offerPrice": 5809,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 25,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-3",
+    "category": "Premium Collections",
+    "name": "Madras Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 8682,
+    "offerPrice": 6949,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 32,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-4",
+    "category": "Premium Collections",
+    "name": "Regal Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 9999,
+    "offerPrice": 7499,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 39,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-5",
+    "category": "Premium Collections",
+    "name": "Signature Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 11840,
+    "offerPrice": 8289,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 46,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-6",
+    "category": "Premium Collections",
+    "name": "Artisan Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 13682,
+    "offerPrice": 8889,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.7,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 53,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-7",
+    "category": "Premium Collections",
+    "name": "Cognac Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 14999,
+    "offerPrice": 13499,
+    "discountPercent": 10,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.8,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 60,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-8",
+    "category": "Premium Collections",
+    "name": "Noir Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 16840,
+    "offerPrice": 14309,
+    "discountPercent": 15,
+    "images": [
+      "https://images.unsplash.com/photo-1594223274512-ad4803739b7c?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.2,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 67,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-9",
+    "category": "Premium Collections",
+    "name": "Executive Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 18682,
+    "offerPrice": 14949,
+    "discountPercent": 20,
+    "images": [
+      "https://images.unsplash.com/photo-1603808033192-082d6919d3e1?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.3,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 74,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-10",
+    "category": "Premium Collections",
+    "name": "Voyager Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 19999,
+    "offerPrice": 14999,
+    "discountPercent": 25,
+    "images": [
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.4,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 81,
+    "colors": [
+      "Tan",
+      "Cognac",
+      "Espresso"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-11",
+    "category": "Premium Collections",
+    "name": "Classic Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 21840,
+    "offerPrice": 15289,
+    "discountPercent": 30,
+    "images": [
+      "https://images.unsplash.com/photo-1506629905607-d9c36e5cd441?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.5,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 24,
+    "colors": [
+      "Cognac",
+      "Espresso",
+      "Matte Black"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  },
+  {
+    "id": "premium-collections-12",
+    "category": "Premium Collections",
+    "name": "Reserve Premium Collections",
+    "shortDescription": "Premium luxury-leather crafted for modern Indian luxury wardrobes.",
+    "longDescription": "A refined premium collections piece with full-grain leather feel, durable fittings, elegant finish, and polished detailing for work, travel, gifting, and everyday premium styling.",
+    "price": 23682,
+    "offerPrice": 15389,
+    "discountPercent": 35,
+    "images": [
+      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80",
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=80"
+    ],
+    "rating": 4.6,
+    "reviews": [
+      {
+        "user": "Aarav",
+        "rating": 5,
+        "comment": "Premium finish and fast delivery."
+      },
+      {
+        "user": "Meera",
+        "rating": 4,
+        "comment": "Elegant product with excellent packaging."
+      }
+    ],
+    "stock": 31,
+    "colors": [
+      "Espresso",
+      "Matte Black",
+      "Chestnut"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "deliveryInfo": "Free insured delivery in 3–6 business days across India."
+  }
+]
